@@ -4,7 +4,6 @@
 
 **Scheduled posts, welcome messages and lead follow-ups on WhatsApp and Telegram, from a desktop app**
 
-[![Latest release](https://img.shields.io/github/v/release/Ovidiu1401/autopost-releases?label=release&color=5B5FE0)](https://github.com/Ovidiu1401/autopost-releases/releases/latest)
 ![Node.js](https://img.shields.io/badge/Node.js-22-339933?logo=nodedotjs&logoColor=white)
 ![Electron](https://img.shields.io/badge/Electron-desktop-47848F?logo=electron&logoColor=white)
 ![WhatsApp](https://img.shields.io/badge/WhatsApp-Baileys-25D366?logo=whatsapp&logoColor=white)
@@ -29,7 +28,7 @@ Windows · macOS (Apple Silicon and Intel) · interface in Romanian, English and
 - **55+ releases** shipped through GitHub Actions, with automatic in-app updates and a separate beta channel for testing on real accounts
 - **Operated like a service**: health alerts on the phone, backups, one-command restore of a deleted account, verified updates that roll back on their own if the new version does not start
 
-> This repository hosts the **installers and release notes**. The source code is private.
+> The source code is private. This page presents the project; the app is available on request.
 > All screenshots are from the built-in **simulation mode**, with made-up data: nothing is sent to WhatsApp.
 
 ## 📸 Screenshots
