@@ -97,17 +97,15 @@ flowchart LR
 | Delivery | GitHub Actions: Windows and macOS installers, server package, beta builds |
 | Email | Resend / Brevo / Gmail, templates in 3 languages |
 
-## 📥 Download
+## 📩 Get Autopost
 
-Get the latest version from **[Releases](https://github.com/Ovidiu1401/autopost-releases/releases/latest)**:
+Autopost is not publicly available for download. Accounts are created by invitation only.
 
-- **Windows**: `Autopost-Setup-x.y.z.exe`
-- **macOS with an Apple chip (M1–M4)**: `Autopost-x.y.z-arm64.dmg`
-- **macOS with Intel**: `Autopost-x.y.z-x64.dmg`
+If you are interested in using the app for your business, **contact the owner**:
 
-Requires Windows 10 or newer, or macOS 13 (Ventura) or newer. An account on an Autopost server is needed: accounts are made by invitation.
+[![LinkedIn](https://img.shields.io/badge/Contact%20on-LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ovidiu-stanescu-3516aa248)
 
-> The app is not signed with an Apple certificate yet. On first launch on a Mac: System Settings → Privacy & Security → **Open Anyway**.
+Runs on Windows 10 or newer and macOS 13 (Ventura) or newer.
 
 ## 👤 Author
 
